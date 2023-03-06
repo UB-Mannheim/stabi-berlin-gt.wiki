@@ -6,6 +6,14 @@ Export manual transcriptions for all images in eScriptorium. Unzip the exported 
 
 Export OCR results for all images in eScriptorium. Unzip the exported ZIP file and place the included ALTO files (*.xml) into a new subdirectory `alto`.
 
+```
+Fix OCR results.
+find * -name "*.xml"|xargs grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ"|xargs perl -pi -e 's/Äͤ/Aͤ/g; s/Öͤ/Oͤ/g; s/Üͤ/Uͤ/g; s/äͤ/aͤ/g; s/öͤ/oͤ/g; s/üͤ/uͤ/g; s/ůͤ/uͦ/g' alto/*.xml
+
+# Remove GT files without GT.
+rm -f $(grep -L 'CONTENT="..*"' gt/*)
+```
+
 Go to presentation at http://resolver.staatsbibliothek-berlin.de/SBB00018A0E00010000 and look in the bibliographic data for the link to the METS file.
 
 Get the METS file from https://content.staatsbibliothek-berlin.de/dc/PPN813172837.mets.xml.
