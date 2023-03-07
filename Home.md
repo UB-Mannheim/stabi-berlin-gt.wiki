@@ -16,6 +16,4 @@ find * -name "*.xml"|xargs grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ"|xargs perl
 rm -f $(grep -L 'CONTENT="..*"' gt/*)
 ```
 
-Go to presentation at http://resolver.staatsbibliothek-berlin.de/SBB00018A0E00010000 and look in the bibliographic data for the link to the METS file.
-
-Get the METS file from https://content.staatsbibliothek-berlin.de/dc/PPN813172837.mets.xml.
+Go to presentation at http://resolver.staatsbibliothek-berlin.de/SBB00018A0E00010000 and look in the [bibliographic data](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN813172837&view=overview-info) for the link to the [METS file](https://content.staatsbibliothek-berlin.de/dc/PPN813172837.mets.xml). Download the METS file.
