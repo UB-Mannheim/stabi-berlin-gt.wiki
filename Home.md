@@ -26,10 +26,10 @@ chmod +r */*.xml
 perl -i -ne "tr|\r||d; next if /^\s*$/;print" */*.xml
 
 # Fix OCR results.
-find * -name "*.xml"|xargs grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ"|xargs perl -pi -e 's/Äͤ/Aͤ/g; s/Öͤ/Oͤ/g; s/Üͤ/Uͤ/g; s/äͤ/aͤ/g; s/öͤ/oͤ/g; s/üͤ/uͤ/g; s/ůͤ/uͦ/g'
+grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ" kraken/*.xml | xargs perl -pi -e 's/Äͤ/Aͤ/g; s/Öͤ/Oͤ/g; s/Üͤ/Uͤ/g; s/äͤ/aͤ/g; s/öͤ/oͤ/g; s/üͤ/uͤ/g; s/ůͤ/uͦ/g'
 
 # Remove GT files without GT.
-rm -f $(grep -L 'CONTENT="..*"' gt/*)
+rm -f $(grep -L 'CONTENT="..*"' gt/*.xml)
 
 # Collect GT and OCR results in a single directory.
 (
