@@ -9,8 +9,11 @@ Export manual transcriptions for all images in eScriptorium. Unzip the exported 
 Export OCR results for all images in eScriptorium. Unzip the exported ZIP file and place the included ALTO files (*.xml) into a new subdirectory `kraken`.
 
 ```
+# Fix access rights of all ALTO files (needed for old versions of eScriptorium).
+chmod +r */*.xml
+
 # Remove empty lines in ALTO files.
-perl -i -ne "tr|\r||d; next if /^\s*$/;print" gt/*.xml kraken/*.xml
+perl -i -ne "tr|\r||d; next if /^\s*$/;print" */*.xml
 
 # Fix OCR results.
 find * -name "*.xml"|xargs grep -l -E "Äͤ|Öͤ|Üͤ|äͤ|öͤ|üͤ"|xargs perl -pi -e 's/Äͤ/Aͤ/g; s/Öͤ/Oͤ/g; s/Üͤ/Uͤ/g; s/äͤ/aͤ/g; s/öͤ/oͤ/g; s/üͤ/uͤ/g; s/ůͤ/uͦ/g'
