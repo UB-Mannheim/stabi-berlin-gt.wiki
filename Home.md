@@ -4,6 +4,7 @@ Welcome to the stabi-berlin-gt wiki of [UB Mannheim](https://www.bib.uni-mannhei
 
 This repository contains ground truth which was created during an internship.
 The selected book is from the digital collections of [Staatsbibliothek zu Berlin](http://staatsbibliothek-berlin.de/).
+A copy with fulltext can be regarded  [here](https://dfg-viewer.bib.uni-mannheim.de/viewer?tx_dlf%5Bid%5D=https%3A%2F%2Fub-backup.bib.uni-mannheim.de%2F~stweil%2Fgt%2Fstabi-berlin%2FPPN813172837%2Fmets) with the DFG viewer. The generated [ALTO files](https://ub-backup.bib.uni-mannheim.de/~stweil/gt/stabi-berlin/PPN813172837/alto/) are also available online.
 
 ## About the work done
 
