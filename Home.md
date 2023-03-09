@@ -1,8 +1,18 @@
-Welcome to the stabi-berlin-gt wiki!
+Welcome to the stabi-berlin-gt wiki of [UB Mannheim](https://www.bib.uni-mannheim.de/)!
 
-## How to use manual transcriptions and OCR results from eScriptorium for presentation
+## About this repository
 
-See also [documentation for digi-gt](https://github.com/UB-Mannheim/digi-gt/wiki#alto-export-aus-escriptorium-und-verwendung-f%C3%BCr-pr%C3%A4sentation).
+This repository contains ground truth which was created during an internship.
+The selected book is from the digital collections of [Staatsbibliothek zu Berlin](http://staatsbibliothek-berlin.de/).
+
+## About the work done
+
+All work was done using the [eScriptorium](https://gitlab.com/scripta/escriptorium/) instance of UB Mannheim.
+TODO: add detailed description
+
+## How to use manual transcriptions and OCR results from eScriptorium for online presentation
+
+See also [documentation for digi-gt](https://github.com/UB-Mannheim/digi-gt/wiki#alto-export-aus-escriptorium-und-verwendung-f%C3%BCr-pr%C3%A4sentation) for similar work.
 
 Export manual transcriptions for all images in eScriptorium. Unzip the exported ZIP file and place the included ALTO files (*.xml) into a new subdirectory `gt`.
 
