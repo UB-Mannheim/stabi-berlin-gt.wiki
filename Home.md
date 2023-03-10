@@ -9,7 +9,10 @@ A copy with fulltext can be regarded  [here](https://dfg-viewer.bib.uni-mannheim
 ## About the work done
 
 All work was done using the [eScriptorium](https://gitlab.com/scripta/escriptorium/) instance of UB Mannheim.
-TODO: add detailed description
+
+### PAGE-Export from eScriptorium for Ground Truth
+
+The Ground Truth done in eScriptorium ("manual") was exported from there in an ALTO XML format. 
 
 ## How to use manual transcriptions and OCR results from eScriptorium for online presentation
 
